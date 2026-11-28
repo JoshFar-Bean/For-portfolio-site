@@ -695,10 +695,12 @@
         }
 
         .dot-blue {
+            background: var(--color-blue);
             border-color: var(--color-blue);
         }
 
         .dot-orange {
+            background: var(--color-orange);
             border-color: var(--color-orange);
         }
 
@@ -806,49 +808,6 @@
             line-height: 1.65;
             color: #444;
             margin-bottom: 0;
-        }
-
-        /* Resume CTA Section */
-        .resume-cta-section {
-            text-align: center;
-            margin-top: 6rem;
-            margin-bottom: 6rem;
-        }
-
-        .resume-card {
-            background-color: var(--color-paper-light);
-            border: 2px solid var(--color-blue);
-            border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-            padding: 4rem 2.5rem;
-            max-width: 820px;
-            margin: 0 auto;
-            box-shadow: 4px 8px 24px rgba(91, 123, 138, 0.15);
-            text-align: center;
-        }
-
-        .resume-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.6rem;
-            background-color: var(--color-orange);
-            color: #ffffff;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.1rem;
-            font-weight: 700;
-            padding: 1rem 2.5rem;
-            border-radius: 50px;
-            text-decoration: none;
-            box-shadow: 0 4px 14px rgba(217, 119, 87, 0.35);
-            transition: all 0.3s ease;
-            margin-top: 1rem;
-        }
-
-        .resume-btn:hover {
-            background-color: #c26547;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(217, 119, 87, 0.45);
-            color: #ffffff;
         }
 
         .organic-card {
@@ -1466,12 +1425,11 @@
             transition: height 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
             background-image: linear-gradient(to bottom,
                     #8b5a3c 0%,
-                    #7492a0 17%,
-                    #5b7b8a 33%,
-                    #d97757 50%,
-                    #93a68d 67%,
-                    #7b8e73 83%,
-                    #246b5a 100%);
+                    #7492a0 20%,
+                    #5b7b8a 40%,
+                    #d97757 60%,
+                    #93a68d 80%,
+                    #7b8e73 100%);
             background-repeat: no-repeat;
         }
 
@@ -1485,33 +1443,29 @@
             cursor: pointer;
         }
 
-        /* Color flow: brown -> shade of blue -> blue -> orange -> shade of green -> green -> deep cypress */
+        /* Color flow: brown -> light slate -> slate blue -> terracotta -> sage -> forest sage */
         .prog-step[data-target="hero"] {
             --step-color: #8b5a3c;
         }
 
-        .prog-step[data-target="pro-projects"] {
+        .prog-step[data-target="about-teaser"] {
             --step-color: #7492a0;
         }
 
-        .prog-step[data-target="personal-projects"] {
+        .prog-step[data-target="pro-projects"] {
             --step-color: #5b7b8a;
         }
 
-        .prog-step[data-target="services"] {
+        .prog-step[data-target="personal-projects"] {
             --step-color: #d97757;
         }
 
-        .prog-step[data-target="about-teaser"] {
+        .prog-step[data-target="services"] {
             --step-color: #93a68d;
         }
 
         .prog-step[data-target="connect"] {
             --step-color: #7b8e73;
-        }
-
-        .prog-step[data-target="resume"] {
-            --step-color: #246b5a;
         }
 
         .prog-step-node {
@@ -1565,14 +1519,6 @@
             background: var(--step-color, #8b5a3c);
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
             transform: translateX(2px);
-        }
-
-        .prog-step-link .prog-step-pill {
-            color: #333333;
-        }
-
-        .prog-step-link.active .prog-step-pill {
-            color: #ffffff;
         }
 
         /* Mobile Bottom Progressive Navigator */
@@ -1707,28 +1653,24 @@
             --step-color: #8b5a3c;
         }
 
-        .prog-mobile-dot[data-target="pro-projects"] {
+        .prog-mobile-dot[data-target="about-teaser"] {
             --step-color: #7492a0;
         }
 
-        .prog-mobile-dot[data-target="personal-projects"] {
+        .prog-mobile-dot[data-target="pro-projects"] {
             --step-color: #5b7b8a;
         }
 
-        .prog-mobile-dot[data-target="services"] {
+        .prog-mobile-dot[data-target="personal-projects"] {
             --step-color: #d97757;
         }
 
-        .prog-mobile-dot[data-target="about-teaser"] {
+        .prog-mobile-dot[data-target="services"] {
             --step-color: #93a68d;
         }
 
         .prog-mobile-dot[data-target="connect"] {
             --step-color: #7b8e73;
-        }
-
-        .prog-mobile-dot[data-target="resume"] {
-            --step-color: #246b5a;
         }
 
         .prog-mobile-dot.active {
@@ -1866,11 +1808,6 @@
 
             .hobby-card {
                 text-align: center;
-            }
-
-            .resume-card {
-                padding: 2.5rem 1.5rem;
-                border-radius: 24px;
             }
         }
 
@@ -2556,11 +2493,222 @@
 
 
         /* =========================================
-           Editorial About Me Spotlight (Above Let's Connect)
+           Editorial About Me Spotlight (Beneath Hero)
            ========================================= */
         .about-teaser-section {
-            margin: 5.5rem 0 6.5rem 0;
+            margin: 1rem 0 6rem 0;
             position: relative;
+        }
+
+        #connect {
+            margin-bottom: 8rem;
+        }
+
+        #connect .section-title {
+            margin-bottom: 0.7rem;
+        }
+
+        .connect-subtitle {
+            text-align: center;
+            max-width: 920px;
+            margin: 0 auto 2.25rem;
+        }
+
+        .connect-card {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 2.5rem 2.75rem;
+            display: grid;
+            grid-template-columns: 1.38fr 1fr;
+            gap: 2.25rem;
+            align-items: center;
+            text-align: left;
+        }
+
+        .connect-col-left {
+            min-width: 0;
+        }
+
+        .connect-identity {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: flex-start;
+            gap: 0.45rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .connect-name {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--color-text);
+            line-height: 1.25;
+            margin: 0;
+        }
+
+        .connect-location {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--color-blue-slate);
+            opacity: 0.85;
+        }
+
+        .connect-closing-note {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1.02rem;
+            line-height: 1.65;
+            color: #4a5560;
+            margin: 0;
+        }
+
+        .connect-col-right {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            border-left: 1.5px dashed rgba(91, 123, 138, 0.28);
+            padding-left: 2.25rem;
+        }
+
+        .connect-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            min-height: 44px;
+            padding: 0.78rem 1.55rem;
+            border-radius: 999px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            line-height: 1.2;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .connect-btn-primary {
+            background: var(--color-orange);
+            color: #ffffff;
+            border: 1.5px solid var(--color-orange);
+            box-shadow: 0 4px 14px rgba(217, 119, 87, 0.3);
+        }
+
+        .connect-btn-primary:hover {
+            background: #c26547;
+            border-color: #c26547;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(217, 119, 87, 0.38);
+        }
+
+        .connect-links-stack {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-top: 1.15rem;
+        }
+
+        .connect-text-link {
+            font-family: 'Nunito', sans-serif;
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--color-blue-slate);
+            text-decoration: underline;
+            text-decoration-color: rgba(91, 123, 138, 0.35);
+            text-underline-offset: 3px;
+            transition: color 0.2s ease, text-decoration-color 0.2s ease;
+        }
+
+        .connect-text-link:hover {
+            color: var(--color-orange);
+            text-decoration-color: var(--color-orange);
+        }
+
+        .connect-copy-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.15rem 0;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-family: 'Nunito', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--color-blue-slate);
+            text-align: left;
+            transition: color 0.2s ease;
+        }
+
+        .connect-copy-btn:hover {
+            color: var(--color-orange);
+        }
+
+        .connect-copy-btn:focus-visible {
+            outline: 2px solid var(--color-orange);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        .connect-copy-btn .connect-copy-icon {
+            display: inline-flex;
+            align-items: center;
+            opacity: 0.75;
+            flex-shrink: 0;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .connect-copy-btn:hover .connect-copy-icon {
+            opacity: 1;
+        }
+
+        .connect-copy-btn .icon-check {
+            display: none;
+        }
+
+        .connect-copy-btn.copied {
+            color: var(--color-emerald);
+        }
+
+        .connect-copy-btn.copied .icon-copy {
+            display: none;
+        }
+
+        .connect-copy-btn.copied .icon-check {
+            display: block;
+        }
+
+        .connect-copy-btn.copied .connect-copy-icon {
+            opacity: 1;
+            transform: scale(1.08);
+        }
+
+        @media (max-width: 768px) {
+            .about-teaser-section {
+                margin: 0.5rem 0 4.5rem 0;
+            }
+            #connect {
+                margin-bottom: 6rem;
+            }
+            .connect-subtitle {
+                margin-bottom: 1.75rem;
+            }
+            .connect-card {
+                grid-template-columns: 1fr;
+                gap: 1.65rem;
+                padding: 2rem 1.5rem;
+            }
+            .connect-col-right {
+                border-left: none;
+                border-top: 1.5px dashed rgba(91, 123, 138, 0.28);
+                padding-left: 0;
+                padding-top: 1.5rem;
+            }
         }
 
         .about-spotlight {
@@ -2718,6 +2866,20 @@
             flex-shrink: 0;
         }
 
+        .spotlight-dot.dot-blue {
+            background: var(--color-blue);
+            border-color: var(--color-blue);
+        }
+
+        .spotlight-dot.dot-orange {
+            background: var(--color-orange);
+            border-color: var(--color-orange);
+        }
+
+        .spotlight-dot.dot-green {
+            border-color: var(--color-green);
+        }
+
         .spotlight-stage:hover .spotlight-dot {
             transform: scale(1.25);
         }
@@ -2860,9 +3022,9 @@
             </a>
             <nav class="top-nav-links" aria-label="Main Navigation">
                 <a href="#hero" class="top-nav-link active" data-nav="hero">HOME</a>
+                <a href="about.html" class="top-nav-link" data-nav="about">ABOUT ME</a>
                 <a href="#pro-projects" class="top-nav-link" data-nav="projects">PROJECTS</a>
                 <a href="#services" class="top-nav-link" data-nav="services">CAPABILITIES</a>
-                <a href="about.html" class="top-nav-link" data-nav="about">ABOUT ME</a>
                 <a href="#connect" class="top-nav-link" data-nav="connect">LET'S CONNECT</a>
                 <a href="resume.html" class="top-nav-link" data-nav="resume">RESUME</a>
             </nav>
@@ -2916,6 +3078,10 @@
             <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
             <span class="prog-step-pill">Home</span>
         </a>
+        <a href="#about-teaser" class="prog-step" data-target="about-teaser">
+            <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
+            <span class="prog-step-pill">About Me</span>
+        </a>
         <a href="#pro-projects" class="prog-step" data-target="pro-projects">
             <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
             <span class="prog-step-pill">Professional</span>
@@ -2928,17 +3094,9 @@
             <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
             <span class="prog-step-pill">Capabilities</span>
         </a>
-        <a href="#about-teaser" class="prog-step" data-target="about-teaser">
-            <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
-            <span class="prog-step-pill">About Me</span>
-        </a>
         <a href="#connect" class="prog-step" data-target="connect">
             <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
             <span class="prog-step-pill">Connect</span>
-        </a>
-        <a href="resume.html" class="prog-step prog-step-link" data-target="resume">
-            <span class="prog-step-node"><span class="prog-step-node-inner"></span></span>
-            <span class="prog-step-pill">Resume ↗</span>
         </a>
     </nav>
 
@@ -2952,14 +3110,13 @@
             <div class="prog-mobile-track-bg"></div>
             <div class="prog-mobile-track-fill" id="progMobileTrackFill"></div>
             <button class="prog-mobile-dot active" data-target="hero" aria-label="Go to Home"></button>
+            <button class="prog-mobile-dot" data-target="about-teaser" aria-label="Go to About Me"></button>
             <button class="prog-mobile-dot" data-target="pro-projects"
                 aria-label="Go to Professional Projects"></button>
             <button class="prog-mobile-dot" data-target="personal-projects"
                 aria-label="Go to Personal Projects"></button>
             <button class="prog-mobile-dot" data-target="services" aria-label="Go to Core Capabilities"></button>
-            <button class="prog-mobile-dot" data-target="about-teaser" aria-label="Go to About Me"></button>
             <button class="prog-mobile-dot" data-target="connect" aria-label="Go to Connect"></button>
-            <button class="prog-mobile-dot" data-target="resume" aria-label="Go to Resume"></button>
         </div>
     </nav>
 
@@ -2977,8 +3134,8 @@
                 <span class="hl-architect">Service Architect</span> designing systems that make <span
                     class="hl-experience">purposeful experiences</span> possible.
             </h1>
-            <a href="#pro-projects" class="hero-scroll-trigger" aria-label="Scroll down to Professional Projects">
-                <span class="hero-backstory-text">Explore My Projects</span>
+            <a href="#about-teaser" class="hero-scroll-trigger" aria-label="Scroll down to About Me">
+                <span class="hero-backstory-text">Meet Me &amp; My Work</span>
                 <div class="hero-scroll-cue">
                     <span class="scroll-cue-text">SCROLL DOWN</span>
                     <svg viewBox="0 0 24 24" class="scroll-cue-arrow">
@@ -2992,13 +3149,87 @@
     <!-- Main Content -->
     <main class="container">
 
+        <!-- EDITORIAL ABOUT ME SPOTLIGHT -->
+        <section id="about-teaser" class="section-margin scroll-section about-teaser-section">
+            <div class="about-spotlight">
+                <div class="about-spotlight-portrait">
+                    <div class="about-spotlight-photo-frame">
+                        <img src="portfolio-images/aboutme-images/aboutme-image.webp?v=2" alt="Joshua Farrock" loading="lazy"
+                            onerror="this.style.display='none'; document.getElementById('teaserAvatarFallback').style.display='flex';">
+                        <div class="hero-avatar-fallback" id="teaserAvatarFallback" style="display: none;">
+                            <span>JF</span>
+                            <span class="fallback-sub">Joshua</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-spotlight-content">
+                    <span class="about-spotlight-eyebrow">ABOUT ME</span>
+                    <h2 class="about-spotlight-title">Hi, I’m Joshua.</h2>
+                    <p class="about-spotlight-bio">
+                        I design practical, people-centred experiences across physical spaces and digital services—turning real-world behaviour into systems that last.
+                    </p>
+
+                    <!-- Compact Levelling Up Trajectory Strip -->
+                    <div class="spotlight-trajectory" id="spotlightTrajectory">
+                        <svg class="spotlight-track-svg" id="spotlightTrackSvg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path id="spotlightTrackPath" class="spotlight-track-path" d="" />
+                        </svg>
+
+                        <div class="spotlight-stages">
+                            <div class="spotlight-stage">
+                                <div class="spotlight-stage-node">
+                                    <span class="spotlight-badge badge-blue">BASE STATS</span>
+                                    <div class="spotlight-dot dot-blue" id="spotDot1"></div>
+                                </div>
+                                <div class="spotlight-stage-copy">
+                                    <span class="spotlight-badge badge-blue spotlight-badge-mobile">BASE STATS</span>
+                                    <h3 class="spotlight-stage-heading" style="color: var(--color-blue);">9+ Years</h3>
+                                    <p class="spotlight-stage-sub">Service transformation &amp; frontline ops</p>
+                                </div>
+                            </div>
+
+                            <div class="spotlight-stage">
+                                <div class="spotlight-stage-node">
+                                    <span class="spotlight-badge badge-orange">EXP FARMING</span>
+                                    <div class="spotlight-dot dot-orange" id="spotDot2"></div>
+                                </div>
+                                <div class="spotlight-stage-copy">
+                                    <span class="spotlight-badge badge-orange spotlight-badge-mobile">EXP FARMING</span>
+                                    <h3 class="spotlight-stage-heading" style="color: var(--color-orange);">AI-UX &amp; Prototyping</h3>
+                                    <p class="spotlight-stage-sub">Digital product strategy &amp; live builds</p>
+                                </div>
+                            </div>
+
+                            <div class="spotlight-stage">
+                                <div class="spotlight-stage-node">
+                                    <span class="spotlight-badge badge-green">NEXT UNLOCKS</span>
+                                    <div class="spotlight-dot dot-green" id="spotDot3"></div>
+                                </div>
+                                <div class="spotlight-stage-copy">
+                                    <span class="spotlight-badge badge-green spotlight-badge-mobile">NEXT UNLOCKS</span>
+                                    <h3 class="spotlight-stage-heading" style="color: var(--color-green);">Jan 2027</h3>
+                                    <p class="spotlight-stage-sub">BSc in Psychology (SUSS)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-spotlight-cta-row">
+                        <a href="about.html" class="about-teaser-btn">More about my journey →</a>
+                        <span class="about-spotlight-caption">The story so far — and what recharges me.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- =========================================
              PROFESSIONAL PROJECTS (TOSSED ON THE FLOOR CARDS)
              ========================================= -->
         <section id="pro-projects" class="section-margin scroll-section">
             <h2 class="section-title">PROFESSIONAL PROJECTS</h2>
             <p class="intro-special" style="text-align: center; margin-bottom: 0.75rem;">Large-Scale Service
-                Architecture, Frontline Operations, &amp; Systems Optimisation</p>
+                Architecture, Frontline Operations &amp; Systems Optimisation</p>
             <p
                 style="text-align: center; max-width: 1050px; margin: 0 auto 1.5rem auto; font-size: 1.1rem; color: #444;">
                 A selection of end-to-end service initiatives. Explore the case studies below or visit the dedicated
@@ -3117,7 +3348,7 @@
 
             <h2 class="section-title">PERSONAL PROJECTS</h2>
             <p class="intro-special" style="text-align: center; margin-bottom: 0.75rem;">Generative User Research,
-                Product Discovery, &amp; Multi-Agent AI Architecture</p>
+                Product Discovery &amp; Multi-Agent AI Architecture</p>
             <p
                 style="text-align: center; max-width: 1050px; margin: 0 auto 1.5rem auto; font-size: 1.1rem; color: #444;">
                 Independent discovery initiatives and experimental prototypes exploring mixed-methods human friction and
@@ -3191,7 +3422,7 @@
                 <!-- CS6 Card (Deep Coastal Blue) -->
                 <article class="tossed-card accent-blue-deep">
                     <div class="tossed-card-thumb">
-                        <img src="images/cs6/slide-14-hero.png" loading="lazy"
+                        <img src="images/cs6/slide-14-hero.webp" loading="lazy"
                             alt="Google Maps Plans: Live Gap Resolution for Leisure Planners">
                     </div>
                     <span class="meta-tag"
@@ -3268,86 +3499,11 @@
                 <a href="cs5-thinking-belle.html" class="organic-card pillar-card border-emerald">
                     <h4 style="color: var(--color-emerald);">EMERGING TECH EXPLORATION</h4>
                     <span class="meta-tag"
-                        style="background: var(--color-emerald-wash); color: var(--color-emerald); border-color: var(--color-emerald-light);">RAPID
-                        PROTOTYPING &amp; AUTOMATION</span>
+                        style="background: var(--color-emerald-wash); color: var(--color-emerald); border-color: var(--color-emerald-light);">RAPID PROTOTYPING &amp; AI</span>
                     <p>Embracing emerging technologies to solve complex operational bottlenecks, demonstrating a
                         readiness to learn and prototype unconventional solutions—like automated multi-agent
                         ecosystems—to eliminate manual friction.</p>
                 </a>
-            </div>
-        </section>
-
-        <!-- EDITORIAL ABOUT ME SPOTLIGHT -->
-        <section id="about-teaser" class="section-margin scroll-section about-teaser-section">
-            <div class="about-spotlight">
-                <div class="about-spotlight-portrait">
-                    <div class="about-spotlight-photo-frame">
-                        <img src="portfolio-images/aboutme-images/aboutme-image.webp?v=2" alt="Joshua Farrock" loading="lazy"
-                            onerror="this.style.display='none'; document.getElementById('teaserAvatarFallback').style.display='flex';">
-                        <div class="hero-avatar-fallback" id="teaserAvatarFallback" style="display: none;">
-                            <span>JF</span>
-                            <span class="fallback-sub">Joshua</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-spotlight-content">
-                    <span class="about-spotlight-eyebrow">ABOUT ME</span>
-                    <h2 class="about-spotlight-title">Hi, I’m Joshua.</h2>
-                    <p class="about-spotlight-bio">
-                        I design practical, people-centred experiences across physical spaces and digital services—turning real-world behaviour into systems that last.
-                    </p>
-
-                    <!-- Compact Levelling Up Trajectory Strip -->
-                    <div class="spotlight-trajectory" id="spotlightTrajectory">
-                        <svg class="spotlight-track-svg" id="spotlightTrackSvg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <path id="spotlightTrackPath" class="spotlight-track-path" d="" />
-                        </svg>
-
-                        <div class="spotlight-stages">
-                            <div class="spotlight-stage">
-                                <div class="spotlight-stage-node">
-                                    <span class="spotlight-badge badge-blue">BASE STATS</span>
-                                    <div class="spotlight-dot dot-blue" id="spotDot1"></div>
-                                </div>
-                                <div class="spotlight-stage-copy">
-                                    <span class="spotlight-badge badge-blue spotlight-badge-mobile">BASE STATS</span>
-                                    <h3 class="spotlight-stage-heading" style="color: var(--color-blue);">9+ Years</h3>
-                                    <p class="spotlight-stage-sub">Service transformation &amp; frontline ops</p>
-                                </div>
-                            </div>
-
-                            <div class="spotlight-stage">
-                                <div class="spotlight-stage-node">
-                                    <span class="spotlight-badge badge-orange">EXP FARMING</span>
-                                    <div class="spotlight-dot dot-orange" id="spotDot2"></div>
-                                </div>
-                                <div class="spotlight-stage-copy">
-                                    <span class="spotlight-badge badge-orange spotlight-badge-mobile">EXP FARMING</span>
-                                    <h3 class="spotlight-stage-heading" style="color: var(--color-orange);">AI-UX &amp; Prototyping</h3>
-                                    <p class="spotlight-stage-sub">Digital product strategy &amp; live builds</p>
-                                </div>
-                            </div>
-
-                            <div class="spotlight-stage">
-                                <div class="spotlight-stage-node">
-                                    <span class="spotlight-badge badge-green">NEXT UNLOCKS</span>
-                                    <div class="spotlight-dot dot-green" id="spotDot3"></div>
-                                </div>
-                                <div class="spotlight-stage-copy">
-                                    <span class="spotlight-badge badge-green spotlight-badge-mobile">NEXT UNLOCKS</span>
-                                    <h3 class="spotlight-stage-heading" style="color: var(--color-green);">Jan 2027</h3>
-                                    <p class="spotlight-stage-sub">BSc in Psychology (SUSS)</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="about-spotlight-cta-row">
-                        <a href="about.html" class="about-teaser-btn">Read My Backstory →</a>
-                        <span class="about-spotlight-caption">Career arc, philosophy &amp; hands-on craft</span>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -3359,85 +3515,46 @@
                 class="pottery-decor pottery-decor-right" style="top: 62%; width: 76px; transform: rotate(12deg);">
 
             <h2 class="section-title">LET'S CONNECT</h2>
-            <div style="text-align: center; margin-bottom: 4rem;">
-                <h2
-                    style="font-size: 2.25rem; color: var(--color-blue); margin-bottom: 0.5rem; font-style: normal; font-weight: 800;">
-                    Joshua Farrock</h2>
-                <p
-                    style="font-weight: 700; color: var(--color-orange); font-size: 1.2rem; font-style: italic; margin-bottom: 1.5rem;">
-                    Ready to Bridge Human Behaviour, Delightful Experiences &amp; Service Execution</p>
-                <p style="max-width: 1100px; margin: 0 auto; font-size: 1.1rem; line-height: 1.6;">Thank you for
-                    reviewing my portfolio. I am eager to discuss how my background in service transformation can
-                    support your organisation.</p>
-            </div>
+            <p class="intro-special connect-subtitle">
+                Bridging human behaviour, experience design, and service execution.
+            </p>
 
-            <div class="cs-row" style="align-items: stretch;">
-                <div class="organic-card border-blue" style="flex: 1 1 45%; min-width: 300px; margin-bottom: 0;">
-                    <h4>DIRECT CONTACT</h4>
-                    <p style="font-weight: 800; color: var(--color-text); margin-bottom: 1rem; font-size: 1.15rem;">
-                        Joshua Farrock</p>
-                    <ul style="list-style: none; margin-top: 1rem;">
-                        <li style="margin-bottom: 0.75rem;"><strong>Email:</strong> <a
-                                href="mailto:joshuafarrock@gmail.com" class="contact-link">joshuafarrock@gmail.com</a>
-                        </li>
-                        <li style="margin-bottom: 0.75rem;"><strong>LinkedIn:</strong> <a
-                                href="https://linkedin.com/in/joshua-farrock" target="_blank" rel="noopener noreferrer"
-                                class="contact-link">linkedin.com/in/joshua-farrock</a></li>
-                    </ul>
+            <div class="organic-card border-blue connect-card">
+                <div class="connect-col-left">
+                    <div class="connect-identity">
+                        <h3 class="connect-name">Joshua Farrock</h3>
+                        <span class="connect-location">&middot; Singapore</span>
+                    </div>
+                    <p class="connect-closing-note">
+                        Thanks for looking through my work. Always open to fresh conversations, new ideas, and chances to learn.
+                    </p>
                 </div>
-                <div class="organic-card border-green" style="flex: 1 1 45%; min-width: 300px; margin-bottom: 0;">
-                    <h4>ACTIVE UPSKILLING &amp; EDUCATION</h4>
-                    <p style="font-weight: 800; color: var(--color-green); margin-bottom: 1.5rem; font-style: italic;">
-                        Continuous Growth</p>
-                    <ul style="list-style: none;">
-                        <li style="margin-bottom: 1.25rem; line-height: 1.4;">
-                            <strong style="color: var(--color-text);">Bachelor of Science in Psychology
-                                (Part-Time)</strong><br>
-                            SUSS (Commencing Jan 2027)
-                        </li>
-                        <li style="margin-bottom: 1.25rem; line-height: 1.4;">
-                            <strong style="color: var(--color-text);">Advanced Professional Certification in AI-Powered
-                                UX Design &amp; Digital Product Strategy</strong><br>
-                            NTU PACE (Aug - Dec 2026)
-                        </li>
-                        <li style="line-height: 1.4;">
-                            <strong style="color: var(--color-text);">Career Program Certification in Senior Service
-                                Designer + AI</strong><br>
-                            IxDF (Oct - Dec 2026)
-                        </li>
-                    </ul>
+
+                <div class="connect-col-right">
+                    <a href="resume.html" target="_blank" rel="noopener noreferrer"
+                        class="connect-btn connect-btn-primary">View My Resume ↗</a>
+
+                    <div class="connect-links-stack">
+                        <a href="https://linkedin.com/in/joshua-farrock" target="_blank" rel="noopener noreferrer"
+                            class="connect-text-link">LinkedIn ↗</a>
+
+                        <button type="button" class="connect-copy-btn" id="copyEmailBtn"
+                            data-email="joshuafarrock@gmail.com" aria-label="Copy email address joshuafarrock@gmail.com">
+                            <span class="connect-copy-label">joshuafarrock@gmail.com</span>
+                            <span class="connect-copy-icon" aria-hidden="true">
+                                <svg class="icon-copy" viewBox="0 0 24 24" width="15" height="15" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                                <svg class="icon-check" viewBox="0 0 24 24" width="15" height="15" fill="none"
+                                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- =========================================
-             9. RESUME TEASER (FOOTER)
-             ========================================= -->
-        <section id="resume" class="section-margin scroll-section resume-cta-section">
-            <!-- Pottery Accents -->
-            <img src="portfolio-images/pottery-decor/pottery-yellow-mug.png" alt="" aria-hidden="true" loading="lazy"
-                class="pottery-decor pottery-decor-left" style="top: 20%; width: 66px; transform: rotate(10deg);">
-            <img src="portfolio-images/pottery-decor/pottery-teal-bowl.png" alt="" aria-hidden="true" loading="lazy"
-                class="pottery-decor pottery-decor-right" style="top: 48%; width: 70px; transform: rotate(-9deg);">
-
-            <div class="resume-card">
-                <span class="meta-tag"
-                    style="background: var(--color-blue-wash); color: var(--color-blue); border-color: var(--color-blue-light); margin-bottom: 1.25rem;">PROFESSIONAL
-                    SUMMARY</span>
-                <h2 style="font-size: 2.5rem; color: var(--color-blue); font-weight: 800; margin-bottom: 1rem;">At A
-                    Glance</h2>
-                <p
-                    style="font-size: 1.15rem; max-width: 640px; margin: 0 auto 2rem auto; line-height: 1.7; color: var(--color-text);">
-                    Curious to find out more about my background? Take a look at my resume for a quick summary of my
-                    professional journey, operational experience, and other career details.
-                </p>
-                <a href="resume.html" target="_blank" rel="noopener noreferrer" class="resume-btn">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                        <path
-                            d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
-                    </svg>
-                    View My Resume
-                </a>
             </div>
         </section>
 
@@ -3451,11 +3568,11 @@
         if (backstoryTrigger) {
             backstoryTrigger.addEventListener('click', (e) => {
                 e.preventDefault();
-                const target = document.getElementById('pro-projects');
+                const target = document.getElementById('about-teaser');
                 if (target) {
                     target.scrollIntoView({ behavior: 'smooth' });
                     if (history.pushState) {
-                        history.pushState(null, null, '#pro-projects');
+                        history.pushState(null, null, '#about-teaser');
                     }
                 }
             });
@@ -3497,30 +3614,111 @@
         const desktopTrackFill = document.getElementById('progTrackFill');
         const mobileTrackFill = document.getElementById('progMobileTrackFill');
         const topNavLinks = document.querySelectorAll('.top-nav-link');
-        const targetIds = ['hero', 'pro-projects', 'personal-projects', 'services', 'about-teaser', 'connect', 'resume'];
+        const targetIds = ['hero', 'about-teaser', 'pro-projects', 'personal-projects', 'services', 'connect'];
 
         const topNavMap = {
             'hero': 'hero',
+            'about-teaser': 'about',
             'pro-projects': 'projects',
             'personal-projects': 'projects',
             'services': 'services',
-            'about-teaser': 'about',
-            'connect': 'connect',
-            'resume': 'resume'
+            'connect': 'connect'
         };
 
+        let currentActiveSectionId = 'hero';
+        let lastObserverSectionId = 'hero';
+
+        function setActiveSection(id) {
+            currentActiveSectionId = id;
+            updateProgressiveNav(id);
+
+            const topNavKey = topNavMap[id];
+            if (topNavKey) {
+                topNavLinks.forEach(link => {
+                    if (link.getAttribute('data-nav') === topNavKey) {
+                        link.classList.add('active');
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function isAtPageBottom() {
+            return (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 40);
+        }
+
         // Hide left side progression when at the top of the home page (Hero)
+        // and ensure Connect activates cleanly at the bottom of the page
         function checkHeroScroll() {
-            if (!desktopNav) return;
-            const hero = document.getElementById('hero');
-            const heroThreshold = hero ? Math.min(300, hero.offsetHeight * 0.4) : 250;
-            if (window.scrollY > heroThreshold) {
-                desktopNav.classList.add('visible');
-            } else {
-                desktopNav.classList.remove('visible');
+            if (desktopNav) {
+                const hero = document.getElementById('hero');
+                const heroThreshold = hero ? Math.min(300, hero.offsetHeight * 0.4) : 250;
+                if (window.scrollY > heroThreshold) {
+                    desktopNav.classList.add('visible');
+                } else {
+                    desktopNav.classList.remove('visible');
+                }
+            }
+
+            if (isAtPageBottom()) {
+                if (currentActiveSectionId !== 'connect') {
+                    setActiveSection('connect');
+                }
+            } else if (currentActiveSectionId === 'connect') {
+                const connectEl = document.getElementById('connect');
+                if (connectEl && connectEl.getBoundingClientRect().top > window.innerHeight * 0.5) {
+                    setActiveSection(lastObserverSectionId !== 'connect' ? lastObserverSectionId : 'services');
+                }
             }
         }
         window.addEventListener('scroll', checkHeroScroll, { passive: true });
+
+        // Click-to-copy email interaction in Let's Connect card
+        const copyEmailBtn = document.getElementById('copyEmailBtn');
+        if (copyEmailBtn) {
+            let copyResetTimer = null;
+            const copyLabel = copyEmailBtn.querySelector('.connect-copy-label');
+            const emailAddress = copyEmailBtn.getAttribute('data-email') || 'joshuafarrock@gmail.com';
+
+            const showCopiedState = () => {
+                copyEmailBtn.classList.add('copied');
+                if (copyLabel) copyLabel.textContent = 'Copied!';
+                if (copyResetTimer) clearTimeout(copyResetTimer);
+                copyResetTimer = setTimeout(() => {
+                    copyEmailBtn.classList.remove('copied');
+                    if (copyLabel) copyLabel.textContent = emailAddress;
+                }, 2000);
+            };
+
+            copyEmailBtn.addEventListener('click', () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(emailAddress).then(showCopiedState).catch(() => {
+                        const ta = document.createElement('textarea');
+                        ta.value = emailAddress;
+                        ta.setAttribute('readonly', '');
+                        ta.style.position = 'fixed';
+                        ta.style.opacity = '0';
+                        document.body.appendChild(ta);
+                        ta.select();
+                        try { document.execCommand('copy'); } catch (e) {}
+                        document.body.removeChild(ta);
+                        showCopiedState();
+                    });
+                } else {
+                    const ta = document.createElement('textarea');
+                    ta.value = emailAddress;
+                    ta.setAttribute('readonly', '');
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); } catch (e) {}
+                    document.body.removeChild(ta);
+                    showCopiedState();
+                }
+            });
+        }
 
         function updateProgressiveNav(activeId) {
             let activeIdx = targetIds.indexOf(activeId);
@@ -3593,17 +3791,9 @@
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     const id = entry.target.getAttribute('id');
-                    updateProgressiveNav(id);
-
-                    const topNavKey = topNavMap[id];
-                    if (topNavKey) {
-                        topNavLinks.forEach(link => {
-                            if (link.getAttribute('data-nav') === topNavKey) {
-                                link.classList.add('active');
-                            } else {
-                                link.classList.remove('active');
-                            }
-                        });
+                    lastObserverSectionId = id;
+                    if (!isAtPageBottom()) {
+                        setActiveSection(id);
                     }
                 }
             });
@@ -3623,7 +3813,7 @@
         });
 
         window.addEventListener('load', () => {
-            updateProgressiveNav('hero');
+            setActiveSection('hero');
             checkHeroScroll();
         });
 
