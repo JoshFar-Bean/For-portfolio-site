@@ -2778,6 +2778,51 @@
             text-decoration: underline;
             text-underline-offset: 3px;
         }
+        #reflections {
+            margin-top: 2.75rem;
+            margin-bottom: 2.5rem;
+        }
+        .cs6-testing-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin: 1.25rem 0 1.45rem 0;
+        }
+        .cs6-testing-tile {
+            background: rgba(244, 241, 234, 0.72);
+            border: 1px solid rgba(44, 95, 138, 0.22);
+            border-radius: 14px;
+            padding: 1rem 1.1rem;
+        }
+        .cs6-testing-kicker {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--color-blue-deep);
+            margin-bottom: 0.35rem;
+        }
+        .cs6-testing-stat {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--color-text);
+            margin-bottom: 0.25rem;
+            line-height: 1.3;
+        }
+        .cs6-testing-note {
+            font-size: 0.88rem;
+            line-height: 1.5;
+            color: #4f5d6b;
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            .cs6-testing-strip {
+                grid-template-columns: 1fr;
+            }
+        }
         .cs6-summary a:hover {
             color: var(--color-blue);
         }
@@ -3383,7 +3428,7 @@
                         <span class="project-mini-pill">Interaction Design</span>
                         <span class="project-mini-pill">Prototyping</span>
                     </div>
-                    <p class="cs6-role">Role: UX &amp; Product Strategy Capstone (Personal Project)</p>
+                    <p class="cs6-role">Role: UX &amp; Product Strategy Capstone • Live Prototype (Independent Concept, Not a Shipped Launch)</p>
                     <p class="cs6-subhead" style="margin-bottom: 0.65rem;">UX and product strategy capstone built around a five-part planning flow and interactive prototype.</p>
                     <p class="cs6-subhead"><strong>"Plan Your Day. Bounce Away."</strong></p>
                     <div class="cs6-cta-row">
@@ -3452,23 +3497,23 @@
                      SECTION 2: DISCOVERY
                      ========================================= -->
                 <section id="discovery" class="cs6-section-card cs-section-anchor">
-                    <h2 class="cs6-section-heading">2. Discovery &amp; Why It Matters</h2>
+                    <h2 class="cs6-section-heading">2. Discovery Handoff &amp; Why It Matters</h2>
                     <p class="cs6-summary">
-                        Building on the n = 55 discovery study in <a href="cs4-saved-places.html">Case Study 04</a>, pre-trip planning leaks <strong>81%</strong> of users off-platform into spreadsheets and chats, while over <strong>50%</strong> of planners struggle with scheduling, logistics, and group preferences mid-trip—making in-app adaptation vital for session time and local discovery.
+                        Building on the n = 55 pre-trip discovery baseline already established in <a href="cs4-saved-places.html">Case Study 04</a>, this capstone picks up once travellers are already on the move—focusing on <strong>on-trip adaptation mechanics, state logic, and prototype trade-offs</strong> that keep live itineraries inside Google Maps.
                     </p>
                     <button type="button" class="cs6-drawer-toggle" aria-expanded="false" aria-controls="drawer-discovery">
-                        <span>Expand for leakage, during-trip struggles &amp; business stakes</span>
+                        <span>Expand for CS04 handoff context, habit fit &amp; scoping stakes</span>
                         <svg class="cs6-drawer-chevron" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
                         </svg>
                     </button>
-                    <div class="cs6-drawer-panel" id="drawer-discovery" role="region" aria-label="Leakage, during-trip struggles and business stakes">
+                    <div class="cs6-drawer-panel" id="drawer-discovery" role="region" aria-label="CS04 handoff context, habit fit and scoping stakes">
                         <div class="cs6-drawer-inner">
                             <div class="cs6-drawer-content">
                                 <ul class="cs6-drawer-list">
-                                    <li><strong>Pre-Trip Leakage &amp; Planner Struggles:</strong> Nearly three-quarters save spots in Google Maps, yet <strong>81%</strong> leave to organise plans across spreadsheets and chat apps; during the trip, over <strong>50%</strong> of surveyed planners (n = 55) struggle with logistics (56.8%), scheduling (54.5%), and group preferences (50%) when plans need to adapt on the ground.</li>
-                                    <li><strong>Habit Fit &amp; AI Control:</strong> Maps plus everyday chat apps (WhatsApp/Telegram) win on lowest shared effort without extra downloads, while standalone AI planners see <strong>1 in 42</strong> retention when users still manually cross-check live hours and routes.</li>
-                                    <li><strong>Stakes for Google Maps:</strong> Leaving the trip layer to external tools risks losing active on-trip sessions and high-intent local discovery.</li>
+                                    <li><strong>Handoff From Case Study 04 (n = 55 Baseline):</strong> Pre-trip pin saving and off-platform planning friction are covered in full in <a href="cs4-saved-places.html">Case Study 04</a>. CS06 builds directly from that baseline to solve what happens next: when a saved schedule collides with real-time timing shifts on the street.</li>
+                                    <li><strong>Habit Fit &amp; On-Trip Adaptation Mechanics:</strong> Google Maps paired with everyday chat apps (WhatsApp/Telegram) wins on lowest shared effort without extra downloads, whereas standalone AI planners see <strong>1 in 42</strong> retention when travellers still cross-check live opening hours and transit routes manually.</li>
+                                    <li><strong>State Logic &amp; Prototype Trade-Offs:</strong> Keeping adaptation lightweight inside Maps depends on clear state rules—preserving manual control, recalculating walking and transit times automatically, and cutting bloated all-in-one itinerary dashboards.</li>
                                 </ul>
                             </div>
                         </div>
@@ -3478,17 +3523,17 @@
                 <!-- Carousel 2: Slides 6–8 -->
                 <div class="cs6-cluster-wrap">
                     <div class="image-cluster">
-                            <div class="cluster-item" style="border-color: var(--color-orange);" data-caption="Survey and interview findings (n = 55) showing 81% off-platform organisation leakage and why keeping trips in Maps matters.">
-                                <img src="images/cs6/slide-06.webp" loading="lazy" alt="Slide 6: Survey findings showing 81% off-platform organisation leakage">
+                            <div class="cluster-item" style="border-color: var(--color-orange);" data-caption="Concise CS04 research handoff (n = 55) framing why lightweight on-trip adaptation belongs inside Google Maps.">
+                                <img src="images/cs6/slide-06.webp" loading="lazy" alt="Slide 6: CS04 research handoff showing pre-trip off-platform planning drop-off">
                             </div>
-                            <div class="cluster-item" style="border-color: var(--color-blue);" data-caption="Survey and interview findings (n = 55) showing 81% off-platform organisation leakage and why keeping trips in Maps matters.">
-                                <img src="images/cs6/slide-07.webp" loading="lazy" alt="Slide 7: During-trip planner struggles across logistics, scheduling, and group preferences">
+                            <div class="cluster-item" style="border-color: var(--color-blue);" data-caption="Concise CS04 research handoff (n = 55) framing why lightweight on-trip adaptation belongs inside Google Maps.">
+                                <img src="images/cs6/slide-07.webp" loading="lazy" alt="Slide 7: On-trip adaptation pain points across timing, logistics, and group preferences">
                             </div>
-                            <div class="cluster-item" style="border-color: var(--color-green);" data-caption="Survey and interview findings (n = 55) showing 81% off-platform organisation leakage and why keeping trips in Maps matters.">
-                                <img src="images/cs6/slide-08.webp" loading="lazy" alt="Slide 8: Strategic stakes for keeping trips inside Google Maps">
+                            <div class="cluster-item" style="border-color: var(--color-green);" data-caption="Concise CS04 research handoff (n = 55) framing why lightweight on-trip adaptation belongs inside Google Maps.">
+                                <img src="images/cs6/slide-08.webp" loading="lazy" alt="Slide 8: Strategic stakes for keeping live itineraries inside Google Maps">
                             </div>
                     </div>
-                    <div class="dynamic-caption-container">Survey and interview findings (n = 55) showing 81% off-platform organisation leakage and why keeping trips in Maps matters.</div>
+                    <div class="dynamic-caption-container">Concise CS04 research handoff (n = 55) framing why lightweight on-trip adaptation belongs inside Google Maps.</div>
                 </div>
 
                 <!-- =========================================
@@ -3704,29 +3749,18 @@
                 <section id="impact" class="cs6-section-card cs-section-anchor">
                     <h2 class="cs6-section-heading">5. Impact, Growth Loops &amp; Metrics</h2>
                     <p class="cs6-summary">
-                        Led by a <strong>retention-first</strong> thesis: stopping the <strong>81%</strong> off-platform leakage and keeping planners inside Google Maps from start to finish, supported by an illustrative Singapore gross yield floor of <strong>$63,840 / yr (~$175 / day)</strong> and organic <strong>Product Usage</strong> and <strong>Marketplace</strong> loops.
+                        Led by a <strong>retention-first</strong> thesis anchored on <strong>Within-Trip Retention Rate (Multi-Day Cohort Stickiness)</strong> as the North Star / PMF signal—backed by <em>Ask Maps</em> Drafts → Saved Plans conversion, live <strong>Bounce</strong> usage, and organic <strong>Product Usage</strong> and <strong>Marketplace</strong> loops.
                     </p>
                     <button type="button" class="cs6-drawer-toggle" aria-expanded="false" aria-controls="drawer-impact">
-                        <span>Expand for retention thesis, illustrative formula, growth loops &amp; metrics</span>
+                        <span>Expand for growth loops, measurement signals &amp; illustrative sensitivity check</span>
                         <svg class="cs6-drawer-chevron" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
                         </svg>
                     </button>
-                    <div class="cs6-drawer-panel" id="drawer-impact" role="region" aria-label="Retention thesis, illustrative formula, growth loops and metrics">
+                    <div class="cs6-drawer-panel" id="drawer-impact" role="region" aria-label="Growth loops, measurement signals and illustrative sensitivity check">
                         <div class="cs6-drawer-inner">
                             <div class="cs6-drawer-content">
                                 <ul class="cs6-drawer-list">
-                                    <li><strong>Retention-First Thesis &amp; Illustrative Formula:</strong>
-                                        <span class="cs6-formula-box">212,800 planners/mo × 20% kept by Save Plan × 25% tap Bounce × $0.50 discounted CPC × 12 months = $63,840 / yr (~$175 / day)</span>
-                                        An <strong>illustrative Singapore gross yield floor</strong> (1 city, 1 segment, 1 tap, discounted CPC proxy). On its own, <strong>$63.8K / yr (~$5.3K / mo)</strong> is tiny and non-material to Google—it serves as a directional sensitivity check showing that mid-trip gaps carry real commercial intent, while keeping the <strong>81%</strong> off-platform planners inside Maps remains the primary strategic payoff:
-                                        <ul class="cs6-nested-bullets">
-                                            <li><strong>212,800 planners/mo:</strong> Derived from Singapore Tourism Board (STB) / SingStat arrivals (16.9M in 2025; ~1.4M/mo) × 76% survey planning propensity (n = 55) ≈ 1.06M planners/mo, discounted to a conservative 20% lead-planner / Google Maps capture share (1 in 3–4 party ratio, excluding package/MICE tours and domestic staycationers as a buffer).</li>
-                                            <li><strong>20% kept by Save Plan (Retention):</strong> Grounded in the <strong>81%</strong> off-platform leakage finding—recovering 1 in 5 planners who would otherwise leave for spreadsheets or group chats.</li>
-                                            <li><strong>25% tap Bounce (High-Intent Gap Capture):</strong> Conservative share of retained planners tapping a recommended <em>Bounce</em> pin during a live itinerary gap—capturing high-intent discovery moments rather than passive ad volume (20% × 25% = 5% net effective action rate).</li>
-                                            <li><strong>$0.50 discounted CPC proxy:</strong> Grounded in WordStream / LocaliQ 2026 Google Ads US Search CPC benchmarks ($1.63 Arts &amp; Entertainment, $2.05 Restaurants &amp; Food, $2.14 Travel), discounted ~75% to reflect Singapore/APAC local auction pricing and in-map discovery tap behaviour.</li>
-                                            <li><strong>12 months (Year 1 horizon):</strong> Evaluates initial single-city traction before Phase 2 group collaboration or multi-market adoption (e.g., ~47% / 500k planners ≈ $150k/yr at the same CPC), treating retention as the primary value.</li>
-                                        </ul>
-                                    </li>
                                     <li><strong>Organic Growth Loops:</strong>
                                         <ul class="cs6-nested-bullets">
                                             <li><strong>Product Usage Loop (<em>Save Plan</em> &amp; Share):</strong> Sharing a live <em>Save Plan</em> link in chat brings companions into Google Maps to view live routes, driving zero-friction organic adoption for future trips.</li>
@@ -3735,9 +3769,20 @@
                                     </li>
                                     <li><strong>Measurement Strategy — Actionable Product Signals:</strong>
                                         <ul class="cs6-nested-bullets">
+                                            <li><strong>North Star / PMF Signal — Within-Trip Retention Rate (Multi-Day Cohort Stickiness):</strong> Measures whether planners stay inside Google Maps across multi-day trips rather than reverting to chats or spreadsheets.</li>
                                             <li><strong>Pre-Trip Activation — Conversion Rate (<em>Ask Maps</em> Drafts → Saved Plans):</strong> Tracks whether saving plans natively reduces the <strong>81%</strong> pre-trip drop-off to spreadsheets and chats.</li>
                                             <li><strong>On-Trip Signal — Feature Adoption Rate (Live <em>Bounce</em> Usage):</strong> Tracks whether <em>Bounce</em> resolves live street-corner gaps in-app when schedules shift.</li>
-                                            <li><strong>North Star / PMF Signal — Within-Trip Retention Rate (Multi-Day Cohort Stickiness):</strong> Measures whether planners stay inside Google Maps across multi-day trips rather than reverting to chats or spreadsheets.</li>
+                                        </ul>
+                                    </li>
+                                    <li><strong>Illustrative Sensitivity Breakdown (Secondary Commercial Intent Check):</strong>
+                                        <span class="cs6-formula-box">212,800 planners/mo × 20% kept by Save Plan × 25% tap Bounce × $0.50 discounted CPC × 12 months = $63,840 / yr (~$175 / day)</span>
+                                        An <strong>illustrative Singapore gross yield floor</strong> (1 city, 1 segment, 1 tap, discounted CPC proxy). On its own, <strong>$63.8K / yr (~$5.3K / mo)</strong> is tiny and non-material to Google—it serves solely as a directional sensitivity check showing that mid-trip gaps carry real commercial intent, with no cost or break-even claims:
+                                        <ul class="cs6-nested-bullets">
+                                            <li><strong>212,800 planners/mo:</strong> Derived from Singapore Tourism Board (STB) / SingStat arrivals (16.9M in 2025; ~1.4M/mo) × 76% survey planning propensity (n = 55) ≈ 1.06M planners/mo, discounted to a conservative 20% lead-planner / Google Maps capture share (1 in 3–4 party ratio, excluding package/MICE tours and domestic staycationers as a buffer).</li>
+                                            <li><strong>20% kept by Save Plan (Retention):</strong> Grounded in the <strong>81%</strong> off-platform leakage finding—recovering 1 in 5 planners who would otherwise leave for spreadsheets or group chats.</li>
+                                            <li><strong>25% tap Bounce (High-Intent Gap Capture):</strong> Conservative share of retained planners tapping a recommended <em>Bounce</em> pin during a live itinerary gap—capturing high-intent discovery moments rather than passive ad volume (20% × 25% = 5% net effective action rate).</li>
+                                            <li><strong>$0.50 discounted CPC proxy:</strong> Grounded in WordStream / LocaliQ 2026 Google Ads US Search CPC benchmarks ($1.63 Arts &amp; Entertainment, $2.05 Restaurants &amp; Food, $2.14 Travel), discounted ~75% to reflect Singapore/APAC local auction pricing and in-map discovery tap behaviour.</li>
+                                            <li><strong>12 months (Year 1 horizon):</strong> Evaluates initial single-city traction before Phase 2 group collaboration or multi-market adoption (e.g., ~47% / 500k planners ≈ $150k/yr at the same CPC), treating retention as the primary value.</li>
                                         </ul>
                                     </li>
                                     <li><strong>Ad-Fatigue Guardrail:</strong> The primary product risk is <strong>ad fatigue</strong>—mitigated by prioritising a traveller's own saved places and genuine walking proximity before promoted options.</li>
@@ -3750,8 +3795,8 @@
                 <!-- Carousel 4: Slides 16–18 -->
                 <div class="cs6-cluster-wrap">
                     <div class="image-cluster">
-                            <div class="cluster-item" style="border-color: var(--color-orange);" data-caption="Retention First: stopping 81% off-platform leakage with an illustrative Singapore gross yield floor of $63,840 / yr (~$175 / day).">
-                                <img src="images/cs6/slide-16-formula.webp?v=2" loading="lazy" alt="Slide 16: Retention First — Stops off-platform leakage; captures high-intent moments ($63,840/yr illustrative Singapore gross yield)">
+                            <div class="cluster-item" style="border-color: var(--color-orange);" data-caption="Retention First: stopping off-platform leakage and capturing high-intent mid-trip moments (illustrative Singapore sensitivity check).">
+                                <img src="images/cs6/slide-16-formula.webp?v=3" loading="lazy" alt="Slide 16: Retention First — Stops off-platform leakage and captures high-intent moments (illustrative Singapore gross yield check)">
                             </div>
                             <div class="cluster-item" style="border-color: var(--color-blue);" data-caption="Built-In Organic Growth Loops: zero-friction Save Plan sharing and Bounce-driven venue footfall.">
                                 <img src="images/cs6/slide-17-growth-loops.webp?v=2" loading="lazy" alt="Slide 17: Built-In Organic Growth Loops &amp; Phasing — Product Usage Loop (Save Plan &amp; Share) and Marketplace Loop (Bounce)">
@@ -3760,7 +3805,7 @@
                                 <img src="images/cs6/slide-18-metrics.webp?v=2" loading="lazy" alt="Slide 18: Measurement Strategy — Actionable Product Signals (Conversion Rate, Feature Adoption Rate, and Within-Trip Retention Rate)">
                             </div>
                     </div>
-                    <div class="dynamic-caption-container">Retention First: stopping 81% off-platform leakage with an illustrative Singapore gross yield floor of $63,840 / yr (~$175 / day).</div>
+                    <div class="dynamic-caption-container">Retention First: stopping off-platform leakage and capturing high-intent mid-trip moments (illustrative Singapore sensitivity check).</div>
                 </div>
 
                 <!-- =========================================
@@ -3771,6 +3816,23 @@
                     <p class="cs6-summary">
                         As <em>Ask Maps</em> expanded, focus sharpened on <strong>during-the-trip adaptation</strong>; testing stopped early because the scenario required dual <em>Ask Maps</em> + live-trip context needing more targeted participant screening, alongside static Claude map frames and Maze gesture limits.
                     </p>
+                    <div class="cs6-testing-strip" role="list" aria-label="Key testing realities and constraints">
+                        <div class="cs6-testing-tile" role="listitem">
+                            <span class="cs6-testing-kicker">Early Stop</span>
+                            <div class="cs6-testing-stat">n = 2 • 0% Drop-Off</div>
+                            <p class="cs6-testing-note">Dual Ask Maps + live-trip context required stricter upfront screening.</p>
+                        </div>
+                        <div class="cs6-testing-tile" role="listitem">
+                            <span class="cs6-testing-kicker">Unframed Signal</span>
+                            <div class="cs6-testing-stat">52.0% Misclick • 4.5 / 5 Clarity</div>
+                            <p class="cs6-testing-note">Cold gap task lacked Bounce framing (1.5 / 5 ease vs. faster, calmer flow).</p>
+                        </div>
+                        <div class="cs6-testing-tile" role="listitem">
+                            <span class="cs6-testing-kicker">Tooling Limits</span>
+                            <div class="cs6-testing-stat">Static Frames &amp; Gestures</div>
+                            <p class="cs6-testing-note">Claude map frames lacked pan/zoom; Maze lacked native drag and time-wheel gestures.</p>
+                        </div>
+                    </div>
                     <button type="button" class="cs6-drawer-toggle" aria-expanded="false" aria-controls="drawer-reflections">
                         <span>Expand for Ask Maps shift, why testing stopped &amp; tooling constraints</span>
                         <svg class="cs6-drawer-chevron" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
